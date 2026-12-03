@@ -12,13 +12,6 @@
   --sans: 'DM Sans', sans-serif;
   --serif: 'Playfair Display', Georgia, serif;
 }
-img {
-  max-width: 100%;     /* Responsiva: não estoura o contêiner */
-  height: auto;        /* Mantém a proporção */
-  object-fit: cover;   /* Corta o excesso sem distorcer quando há altura/largura fixas */
-  border-radius: 8px;  /* Cantos arredondados (use 50% para círculo) */
-}
-
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--black); color: var(--white); font-family: var(--sans); }
